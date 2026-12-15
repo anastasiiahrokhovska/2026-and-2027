@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bye 2026, hello 2027</title>
+<meta name="claude:search" content="A 60-minute English lesson page for a B1 student about looking back on the year 2026. It has a mood picker with stickers, a vocabulary list with Ukrainian translations, gap-fill and grammar exercises that check answers, a photo dump for speaking, year awards, a bingo grid, plans for 2027, sliders to rate the year from 0 to 10, and a vision board homework task. Pink scrapbook look with photo cards.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bagel+Fat+One&family=Caveat:wght@600&family=Onest:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* Layout idea: one scrapbook column, each task is a white sheet on pink paper, photos taped on at slight angles. Single light theme by choice. */
+:root{--paper:#ffe9f1;--sheet:#fffafc;--ink:#2b1320;--soft:#7a5566;--pink:#ee3d8b;--red:#e4121b;--butter:#ffc533;--sky:#a9cdf2;--line:#f6c3d6;--ok:#1f9d62;--bad:#d2352f;
+--display:"Bagel Fat One","Arial Black",system-ui,sans-serif;--body:"Onest","Segoe UI",system-ui,sans-serif;--hand:"Caveat","Comic Sans MS",cursive;color-scheme:light}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 17px/1.55 var(--body)}
+img{max-width:100%;display:block}
+main{max-width:900px;margin:0 auto;padding:0 18px 80px;display:flex;flex-direction:column;gap:28px}
+h1,h2,h3{font-family:var(--display);font-weight:400;line-height:1.05;margin:0;text-wrap:balance}
+button,input,select{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+.sheet{background:var(--sheet);border:2px solid var(--ink);border-radius:22px;padding:26px 26px 30px;box-shadow:6px 6px 0 var(--pink);scroll-margin-top:64px}
+.head{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:6px}
+.head h2{font-size:clamp(26px,5vw,36px);flex:1;min-width:200px}
+.time{background:var(--butter);border:2px solid var(--ink);border-radius:99px;padding:2px 12px;font-weight:700;font-size:14px;white-space:nowrap}
+.do{font-weight:500;margin:10px 0 16px;max-width:65ch}
+.say{font-family:var(--hand);font-size:25px;line-height:1.2;color:var(--pink);margin:14px 0 0}
+.btn{background:var(--pink);color:#fff;border:2px solid var(--ink);border-radius:99px;padding:8px 20px;font-weight:700;cursor:pointer;box-shadow:3px 3px 0 var(--ink)}
+.btn:active{transform:translate(2px,2px);box-shadow:1px 1px 0 var(--ink)}
+.btn.ghost{background:var(--sheet);color:var(--ink)}
+ol.q{margin:0;padding-left:1.4em;display:flex;flex-direction:column;gap:8px;max-width:65ch}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{max-width:900px;margin:0 auto;padding:26px 18px 6px;display:grid;grid-template-columns:1.1fr .9fr;gap:18px;align-items:center}
+.hero h1{font-size:clamp(40px,8.5vw,78px);color:var(--red);text-shadow:3px 3px 0 var(--butter)}
+.hero p{margin:12px 0 0;max-width:38ch;font-weight:500}
+.hero .pic{position:relative}
+.hero .pic .pe{position:absolute;width:44%;right:-2%;bottom:-16%;transform:rotate(8deg)}
+.tags{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+.tags span{border:2px solid var(--ink);border-radius:99px;padding:2px 12px;font-size:14px;font-weight:700;background:var(--sheet)}
+nav{position:sticky;top:0;z-index:5;background:var(--paper);border-bottom:2px solid var(--ink);margin-top:26px}
+nav div{max-width:900px;margin:0 auto;padding:8px 18px;display:flex;gap:8px;overflow-x:auto}
+nav a{flex:none;text-decoration:none;color:var(--ink);background:var(--sheet);border:2px solid var(--ink);border-radius:99px;padding:3px 12px;font-size:14px;font-weight:700}
+nav a:hover{background:var(--butter)}
+@media (max-width:640px){.hero{grid-template-columns:1fr}.hero .pic{max-width:340px}}
+</style>
+<header class="hero">
+  <div>
+    <h1>Bye 2026, hello 2027</h1>
+    <p>Today you look back on your year, give out your own awards, make plans and put a final score on 2026.</p>
+    <div class="tags"><span>B1</span><span>60 minutes</span><span>Speaking + grammar</span></div>
+  </div>
+  <div class="pic">
+    <img src="img/y2027.webp" alt="2027 collage with a disco ball and a pink balloon">
+    <img class="pe" src="img/positive.webp" alt="Positive energy sticker">
+  </div>
+</header>
+<nav aria-label="Lesson parts"><div>
+  <a href="#mood">🪩 Mood</a><a href="#words">💬 Words</a><a href="#dump">📸 Photo dump</a><a href="#grammar">🎓 Grammar</a><a href="#awards">🏆 Awards</a><a href="#bingo">🤫 Bingo</a><a href="#plans">🎀 2027</a><a href="#score">⭐ Score</a><a href="#home">🏠 Homework</a>
+</div></nav>
+
+<main>
+
+<style>
+#mood{margin-top:28px}
+.moods{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.mood{background:var(--paper);border:2px solid var(--ink);border-radius:16px;padding:8px 8px 10px;cursor:pointer;display:flex;flex-direction:column;gap:6px;text-align:left}
+.mood .ph{aspect-ratio:1;border-radius:10px;overflow:hidden;display:grid;place-items:center;background:#fff}
+.mood .ph img{width:100%;height:100%;object-fit:cover}
+.mood .ph.cut{background:var(--sky)}.mood .ph.cut img{object-fit:contain;padding:6px}
+.mood b{font-size:15px;line-height:1.2}.mood small{color:var(--soft);font-size:13px;line-height:1.25}
+.mood[aria-pressed="true"]{background:var(--butter);box-shadow:4px 4px 0 var(--pink);transform:rotate(-1.5deg)}
+@media (max-width:640px){.moods{grid-template-columns:repeat(2,1fr)}}
+</style>
+<section class="sheet" id="mood">
+  <div class="head"><h2>🪩 My 2026 in one sticker</h2><span class="time">5 min</span></div>
+  <p class="do">Choose the sticker that shows your 2026. Explain your choice in 3–4 sentences. Then choose one more for your first term at university.</p>
+  <div class="moods" id="moods"></div>
+  <p class="say" id="moodSay">My 2026 was … because …</p>
+</section>
+
+<style>
+.vocab{columns:2;column-gap:34px;margin:0;padding-left:1.2em}
+.vocab li{break-inside:avoid;margin-bottom:7px}
+.vocab i{font-style:normal;color:var(--soft)}
+.vocab.hide i{filter:blur(6px)}
+.bank{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 14px}
+.bank span{background:var(--sky);border:2px solid var(--ink);border-radius:8px;padding:1px 10px;font-weight:700;font-size:15px}
+.gaps input{width:150px;border:0;border-bottom:2px dashed var(--pink);background:transparent;padding:0 4px;font-weight:700;text-align:center}
+.gaps input.ok{color:var(--ok);border-color:var(--ok)}.gaps input.bad{color:var(--bad);border-color:var(--bad)}
+.row{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin-top:16px}
+.res{font-weight:700}
+h3{font-size:22px;margin:24px 0 4px}
+@media (max-width:640px){.vocab{columns:1}}
+</style>
+<section class="sheet" id="words">
+  <div class="head"><h2>💬 Words for looking back</h2><span class="time">10 min</span></div>
+  <p class="do">Read the words aloud. Make one true sentence about your year with any five of them.</p>
+  <ul class="vocab" id="vocab">
+    <li><b>a highlight</b> <i>— найяскравіший момент</i></li>
+    <li><b>an achievement</b> <i>— досягнення</i></li>
+    <li><b>a challenge</b> <i>— виклик, випробування</i></li>
+    <li><b>to overcome</b> <i>— подолати</i></li>
+    <li><b>to be proud of</b> <i>— пишатися</i></li>
+    <li><b>to step out of your comfort zone</b> <i>— вийти із зони комфорту</i></li>
+    <li><b>a turning point</b> <i>— переломний момент</i></li>
+    <li><b>to look back on</b> <i>— озирнутися на, згадувати</i></li>
+    <li><b>to pass an exam</b> <i>— скласти іспит</i></li>
+    <li><b>to cope with</b> <i>— справлятися з</i></li>
+    <li><b>a deadline</b> <i>— крайній термін</i></li>
+    <li><b>to grow as a person</b> <i>— рости як особистість</i></li>
+    <li><b>memorable</b> <i>— незабутній</i></li>
+    <li><b>to give up</b> <i>— здатися, кинути</i></li>
+    <li><b>to look forward to</b> <i>— з нетерпінням чекати</i></li>
+    <li><b>a resolution</b> <i>— новорічна обіцянка собі</i></li>
+  </ul>
+  <div class="row"><button class="btn ghost" id="hideTr" type="button">Hide translations</button></div>
+
+  <h3>Fill in the gaps</h3>
+  <p class="do">Complete the sentences with the words from the box. Then say which sentences are true for you.</p>
+  <div class="bank"><span>highlight</span><span>proud</span><span>challenge</span><span>turning point</span><span>comfort zone</span><span>overcome</span><span>cope</span><span>look forward</span></div>
+  <ol class="q gaps" id="gaps"></ol>
+  <div class="row"><button class="btn" id="gapCheck" type="button">Check answers</button><span class="res" id="gapRes" aria-live="polite"></span></div>
+</section>
+
+<style>
+.dump{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:6px 0 22px}
+.dump figure{margin:0;background:#fff;border:2px solid var(--ink);padding:7px 7px 4px;box-shadow:3px 3px 0 var(--ink)}
+.dump figure:nth-child(odd){transform:rotate(-1.6deg)}.dump figure:nth-child(even){transform:rotate(1.4deg)}
+.dump img{width:100%;aspect-ratio:3/4;object-fit:cover}
+.dump figcaption{font-family:var(--hand);font-size:21px;text-align:center;line-height:1.3}
+@media (max-width:640px){.dump{grid-template-columns:repeat(2,1fr)}}
+</style>
+<section class="sheet" id="dump">
+  <div class="head"><h2>📸 Photo dump</h2><span class="time">8 min</span></div>
+  <p class="do">Look at the photos and answer the questions. Give details: when, where, who with.</p>
+  <div class="dump">
+    <figure><img src="img/snowkick.jpg" alt="Two friends kicking snow at night"><figcaption>snow fight</figcaption></figure>
+    <figure><img src="img/laptop.jpg" alt="A student at a desk with a laptop and papers"><figcaption>exam week</figcaption></figure>
+    <figure><img src="img/party.jpg" alt="People dancing at a party with coloured lights"><figcaption>best night</figcaption></figure>
+    <figure><img src="img/book.jpg" alt="A grammar book, a planner and an energy drink on a table"><figcaption>my therapy</figcaption></figure>
+    <figure><img src="img/friends.jpg" alt="A blurry selfie of a group of friends"><figcaption>my people</figcaption></figure>
+    <figure><img src="img/angels.jpg" alt="Two people making snow angels"><figcaption>snow angels</figcaption></figure>
+    <figure><img src="img/mirror.jpg" alt="Two friends in hoodies taking a mirror selfie"><figcaption>twins</figcaption></figure>
+    <figure><img src="img/grad.jpg" alt="A blonde student in a graduation cap"><figcaption>future me</figcaption></figure>
+  </div>
+  <ol class="q">
+    <li>Which photo looks most like your 2026? Why?</li>
+    <li>Which photo is nothing like your year?</li>
+    <li>What does your desk look like during exam week?</li>
+    <li>What is your “therapy” after a hard day at university?</li>
+    <li>Who did you spend the most time with this year?</li>
+    <li>What was the best party or celebration of 2026?</li>
+    <li>What is the most memorable thing you have done this winter?</li>
+    <li>Which photo from your phone would you add to this dump? Describe it.</li>
+  </ol>
+</section>
+
+<style>
+.rule{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:8px 0 20px}
+.rule div{border:2px solid var(--ink);border-radius:14px;padding:12px 14px;background:var(--paper)}
+.rule div+div{background:#eaf3fc}
+.rule b{display:block;font-family:var(--display);font-weight:400;font-size:20px}
+.rule em{font-style:normal;color:var(--soft);font-size:15px}
+.pick li{line-height:2.1}
+.pick button{border:2px solid var(--ink);background:var(--sheet);border-radius:8px;padding:0 10px;cursor:pointer;font-weight:700;margin:0 2px}
+.pick button.ok{background:#c9f0dc;border-color:var(--ok)}.pick button.bad{background:#fbd5d2;border-color:var(--bad);text-decoration:line-through}
+@media (max-width:640px){.rule{grid-template-columns:1fr}}
+</style>
+<section class="sheet" id="grammar">
+  <div class="head"><h2>🎓 First term, finished</h2><span class="time">8 min</span></div>
+  <p class="do">Read the rule. Then tap the correct form in each sentence.</p>
+  <div class="rule">
+    <div><b>Past Simple</b>The time is finished.<br><em>in September, last week, two days ago, when I was 16</em><br>I <u>started</u> university in September.</div>
+    <div><b>Present Perfect</b>The time is not finished, or the time is not important.<br><em>this year, so far, ever, never, yet, already</em><br>I <u>have met</u> a lot of people this year.</div>
+  </div>
+  <ol class="q pick" id="pick"></ol>
+  <p class="res" id="pickRes" aria-live="polite"></p>
+</section>
+
+<style>
+.aw{display:grid;grid-template-columns:1fr 1fr;gap:12px 20px}
+.aw label{display:flex;flex-direction:column;gap:3px;font-weight:700;font-size:15px}
+.aw input{border:2px solid var(--ink);border-radius:10px;padding:8px 12px;background:#fff;font-weight:400;font-size:17px}
+.awtop{display:grid;grid-template-columns:1fr 150px;gap:16px;align-items:center}
+.awtop img{transform:rotate(7deg)}
+@media (max-width:640px){.aw{grid-template-columns:1fr}.awtop{grid-template-columns:1fr}.awtop img{display:none}}
+</style>
+<section class="sheet" id="awards">
+  <div class="head"><h2>🏆 My 2026 awards</h2><span class="time">8 min</span></div>
+  <div class="awtop">
+    <p class="do">You are the jury. Write a winner for every category. Then present your awards and explain each choice.</p>
+    <img src="img/positive.webp" alt="">
+  </div>
+  <div class="aw" id="aw"></div>
+  <p class="say">And the award for … goes to … because …</p>
+</section>
+
+<style>
+.bingo{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.bingo button{aspect-ratio:1.25;border:2px solid var(--ink);border-radius:12px;background:var(--paper);padding:6px;font-size:14px;line-height:1.2;font-weight:500;cursor:pointer}
+.bingo button[aria-pressed="true"]{background:var(--pink);color:#fff;font-weight:700}
+@media (max-width:640px){.bingo{grid-template-columns:repeat(2,1fr)}.bingo button{aspect-ratio:2.2}}
+</style>
+<section class="sheet" id="bingo">
+  <div class="head"><h2>🤫 Confession bingo</h2><span class="time">6 min</span></div>
+  <p class="do">Tap everything you have done in 2026. Then tell the story behind three squares.</p>
+  <div class="bingo" id="bingoGrid"></div>
+  <div class="row"><span class="res" id="bingoRes" aria-live="polite">0 of 16</span></div>
+  <p class="say">In 2026 I’ve … It happened in … when …</p>
+</section>
+
+<style>
+.plans{display:grid;grid-template-columns:1fr 210px;gap:22px;align-items:start}
+.plans img{border:2px solid var(--ink);border-radius:14px;transform:rotate(3deg);box-shadow:4px 4px 0 var(--ink)}
+.forms{margin:0 0 14px;padding-left:1.2em}
+.st li{font-weight:700}.st li span{font-weight:400;color:var(--soft)}
+@media (max-width:640px){.plans{grid-template-columns:1fr}.plans img{max-width:200px}}
+</style>
+<section class="sheet" id="plans">
+  <div class="head"><h2>🎀 Hello, 2027</h2><span class="time">7 min</span></div>
+  <div class="plans">
+    <div>
+      <ul class="forms">
+        <li><b>I’m going to</b> + verb: a plan you have already made</li>
+        <li><b>I will / I won’t</b> + verb: a promise or a prediction</li>
+        <li><b>I hope to / I’d like to</b> + verb: a wish</li>
+      </ul>
+      <p class="do">Finish every sentence about your 2027. Say them aloud.</p>
+      <ol class="q st">
+        <li>In 2027 I’m going to <span>…</span></li>
+        <li>I hope to <span>…</span></li>
+        <li>I’d like to learn how to <span>…</span></li>
+        <li>I’m going to spend more time <span>…</span></li>
+        <li>I’m going to stop <span>…</span></li>
+        <li>I will definitely <span>…</span></li>
+        <li>I probably won’t <span>…</span></li>
+        <li>By next December I want to <span>…</span></li>
+      </ol>
+    </div>
+    <img src="img/heart.jpg" alt="A pink heart with the words This year is my year">
+  </div>
+</section>
+
+<style>
+.score{display:grid;grid-template-columns:1fr 1fr;gap:10px 26px;margin-bottom:20px}
+.score label{display:grid;grid-template-columns:1fr 34px;align-items:center;font-weight:700;font-size:15px}
+.score output{font-family:var(--display);font-size:22px;text-align:right;font-variant-numeric:tabular-nums}
+input[type=range]{grid-column:1/-1;width:100%;accent-color:var(--pink)}
+.final{display:grid;grid-template-columns:1fr 1fr;gap:22px;align-items:center;border-top:2px dashed var(--line);padding-top:20px}
+.final img{border:2px solid var(--ink);border-radius:14px}
+.big{font-family:var(--display);font-size:clamp(70px,16vw,120px);line-height:.9;color:var(--red);text-shadow:4px 4px 0 var(--butter);font-variant-numeric:tabular-nums}
+.big small{font-size:.35em;color:var(--ink);text-shadow:none}
+#verdict{font-weight:700;margin:6px 0 10px;min-height:1.5em}
+@media (max-width:640px){.score,.final{grid-template-columns:1fr}}
+</style>
+<section class="sheet" id="score">
+  <div class="head"><h2>⭐ Rate your 2026</h2><span class="time">6 min</span></div>
+  <p class="do">Give each part of your year a score from 0 to 10. Explain every score in one sentence. Then choose your final score.</p>
+  <div class="score" id="cats"></div>
+  <p class="res">Average of your scores: <span id="avg">5.0</span></p>
+  <div class="final">
+    <div>
+      <div class="big"><span id="bigNum">5</span><small> / 10</small></div>
+      <p id="verdict"></p>
+      <label for="overall"><b>My final score for 2026</b></label>
+      <input type="range" id="overall" min="0" max="10" step="1" value="5">
+      <p class="say">I give 2026 … out of 10 because …<br>It would be a 10 if …</p>
+    </div>
+    <img src="img/ten.jpg" alt="Four cartoon judges by a pool holding up score cards with 10">
+  </div>
+</section>
+
+<style>
+.hw{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.hw ol,.hw ul{margin:0;padding-left:1.3em;display:flex;flex-direction:column;gap:7px}
+.hw ul{list-style:"♡  "}
+#home{background:#fff3c9}
+@media (max-width:640px){.hw{grid-template-columns:1fr}}
+</style>
+<section class="sheet" id="home">
+  <div class="head"><h2>🏠 Homework: my 2027 vision board</h2><span class="time">2 min</span></div>
+  <p class="do">Make a vision board for 2027 and get ready to talk about it for 2 minutes at the next lesson.</p>
+  <div class="hw">
+    <div>
+      <h3>Steps</h3>
+      <ol>
+        <li>Open Canva or Pinterest and create a board called “My 2027”.</li>
+        <li>Find 8–10 pictures that show your goals and dreams.</li>
+        <li>Cover these areas: studies, health, travel, friends and family, hobbies, money, style.</li>
+        <li>Add one crazy dream. No limits.</li>
+        <li>Add 3–5 words or short quotes in English.</li>
+        <li>Prepare a 2-minute talk about your board.</li>
+        <li>Use at least five words from today’s list.</li>
+        <li>Use <b>going to</b>, <b>hope to</b> and <b>would like to</b> at least five times.</li>
+      </ol>
+    </div>
+    <div>
+      <h3>Useful phrases</h3>
+      <ul>
+        <li>In the centre of my board you can see …</li>
+        <li>This picture represents …</li>
+        <li>I’ve put this here because …</li>
+        <li>My main goal for 2027 is …</li>
+        <li>I’m going to …</li>
+        <li>I hope to … by the end of the year.</li>
+        <li>This one is my craziest dream: …</li>
+        <li>If I achieve this, I’ll feel …</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<script>
+const $=s=>document.querySelector(s);
+const store={get(k,d){try{const v=localStorage.getItem('wrap26:'+k);return v==null?d:JSON.parse(v)}catch(e){return d}},set(k,v){try{localStorage.setItem('wrap26:'+k,JSON.stringify(v))}catch(e){}}};
+
+/* mood */
+const moods=[["raccoon.webp","Rock star","wild, loud, lots of fun",1],["cat.webp","Soft life","calm, cosy, relaxed",1],["kevin.webp","Total shock","full of surprises",1],["sheep.jpg","Pretty good","no complaints"],["luggage.jpg","Exhausted","always busy, always running"],["mask.jpg","Chaotic self-care","fries in bed and face masks"],["slay.jpg","Slay","I did really well"],["pink.jpg","Top secret","full of stories I can’t tell"]];
+const mBox=$('#moods');
+moods.forEach((m,i)=>{const b=document.createElement('button');b.type='button';b.className='mood';b.setAttribute('aria-pressed','false');
+ b.innerHTML=`<span class="ph${m[3]?' cut':''}"><img src="img/${m[0]}" alt=""></span><b>${m[1]}</b><small>${m[2]}</small>`;
+ b.onclick=()=>{mBox.querySelectorAll('.mood').forEach(x=>x.setAttribute('aria-pressed','false'));b.setAttribute('aria-pressed','true');$('#moodSay').textContent=`My 2026 was “${m[1]}” because …`;store.set('mood',i)};mBox.append(b)});
+const sm=store.get('mood',null);if(sm!=null&&mBox.children[sm])mBox.children[sm].click();
+
+/* vocab */
+$('#hideTr').onclick=e=>{const h=$('#vocab').classList.toggle('hide');e.target.textContent=h?'Show translations':'Hide translations'};
+
+/* gaps */
+const gaps=[["The "," of my year was the summer trip with my friends.","highlight"],["I’m really "," of myself because I passed all my exams.","proud"],["Living without my parents was the biggest "," of 2026.","challenge"],["Starting university was a real "," in my life.","turning point"],["I gave a talk to fifty people. I really stepped out of my ",".","comfort zone"],["I was afraid of maths, but I managed to "," my fear.","overcome"],["In December I had five deadlines. It was hard to "," with the stress.","cope"],["I can’t wait for the holidays! I really "," to sleeping until noon.","look forward"]];
+const gv=store.get('gaps',[]);
+gaps.forEach((g,i)=>{const li=document.createElement('li');li.innerHTML=`${g[0]}<input id="gap${i}" aria-label="Gap ${i+1}" autocomplete="off" autocapitalize="off">${g[1]}`;$('#gaps').append(li);const inp=li.querySelector('input');inp.value=gv[i]||'';inp.oninput=()=>{inp.className='';gv[i]=inp.value;store.set('gaps',gv)}});
+$('#gapCheck').onclick=()=>{let n=0;gaps.forEach((g,i)=>{const inp=$('#gap'+i),ok=inp.value.trim().toLowerCase().replace(/\s+/g,' ')===g[2];inp.className=ok?'ok':'bad';n+=ok});$('#gapRes').textContent=n===8?'8 / 8. Perfect!':`${n} / 8. Fix the red ones and check again.`};
+
+/* grammar */
+const pick=[["I "," university in September.",["started","have started"],0],["I "," so many new people this year.",["met","have met"],1],["We "," our first exam two weeks ago.",["had","have had"],0],["I "," so much coffee in my life!",["never drank","have never drunk"],1],[""," your winter exams yet?",["Did you finish","Have you finished"],1],["Last winter my friends and I "," snow angels in the park.",["made","have made"],0],["I "," three whole series so far this year.",["watched","have watched"],1],["When I "," sixteen, I didn’t know what to study.",["was","have been"],0]];
+let done=0,right=0;
+pick.forEach(p=>{const li=document.createElement('li');li.append(p[0]);let first=true;
+ p[2].forEach((o,k)=>{const b=document.createElement('button');b.type='button';b.textContent=o;
+  b.onclick=()=>{if(li.dataset.done)return;if(k===p[3]){b.className='ok';li.dataset.done=1;done++;if(first)right++;$('#pickRes').textContent=done===8?`Done! ${right} / 8 correct on the first try.`:''}else{b.className='bad';first=false}};
+  li.append(b);if(k===0)li.append(' / ')});
+ li.append(p[1]);$('#pick').append(li)});
+
+/* awards */
+const aw=["Song of the year","Series or film of the year","Person of the year","Best day of the year","Funniest moment","Best thing I bought","Hardest subject at university","Lesson of the year"];
+const av=store.get('aw',[]);
+aw.forEach((a,i)=>{const l=document.createElement('label');l.innerHTML=`${a}<input id="aw${i}" autocomplete="off" placeholder="The winner is …">`;const inp=l.querySelector('input');inp.value=av[i]||'';inp.oninput=()=>{av[i]=inp.value;store.set('aw',av)};$('#aw').append(l)});
+
+/* bingo */
+const bi=["pulled an all-nighter","been late for a class","made a new close friend","cried over homework","tried a new hobby","travelled to a new city","cooked something new","fallen asleep in a lecture","changed my hairstyle","watched a whole series in one weekend","done something scary for the first time","got a surprise gift","lost something important","learned a new skill","danced until morning","said yes to something crazy"];
+const bv=store.get('bingo',[]);
+const bCount=()=>{const n=document.querySelectorAll('#bingoGrid [aria-pressed="true"]').length;$('#bingoRes').textContent=`${n} of 16`+(n>=12?'. What a year!':'')};
+bi.forEach((t,i)=>{const b=document.createElement('button');b.type='button';b.textContent=t;b.setAttribute('aria-pressed',bv[i]?'true':'false');b.onclick=()=>{bv[i]=!bv[i];b.setAttribute('aria-pressed',bv[i]?'true':'false');store.set('bingo',bv);bCount()};$('#bingoGrid').append(b)});bCount();
+
+/* score */
+const cats=["Studies","Friends","Family","Health and sleep","Fun and travel","English","Self-confidence","Money"];
+const cv=store.get('cats',cats.map(()=>5));
+const avg=()=>$('#avg').textContent=(cv.reduce((a,b)=>a+ +b,0)/cv.length).toFixed(1);
+cats.forEach((c,i)=>{const l=document.createElement('label');l.innerHTML=`<span>${c}</span><output>${cv[i]}</output><input type="range" id="cat${i}" min="0" max="10" step="1" value="${cv[i]}">`;const r=l.querySelector('input');r.oninput=()=>{cv[i]=+r.value;l.querySelector('output').textContent=r.value;store.set('cats',cv);avg()};$('#cats').append(l)});avg();
+const verdicts=["Delete this year, please.","Let’s never talk about it.","A very hard year.","More downs than ups.","Not my year, but I survived.","Half good, half chaos.","A decent year.","A good year with great moments.","A really great year!","Almost perfect!","Perfect ten. This year was my year!"];
+const ov=$('#overall');ov.value=store.get('overall',5);
+const showO=()=>{$('#bigNum').textContent=ov.value;$('#verdict').textContent=verdicts[ov.value];store.set('overall',+ov.value)};
+ov.oninput=showO;showO();
+</script>
+</body>
+</html>
