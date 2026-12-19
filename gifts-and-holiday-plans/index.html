@@ -1,0 +1,524 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gifts and holiday plans</title>
+<meta name="claude:search" content="An interactive English lesson for an adult learner at A2+/B1 about December plans, childhood Christmas ads and gifts, built around future forms: will, be going to, present continuous, present simple for timetables and might. The student clicks through a warm-up, a vision board talk, five grammar cards, four grammar exercises including a sentence builder and find the mistake, ad predictions, photo predictions, a diary task, gift vocabulary with Ukrainian translations, a shop dialogue, speaking and homework. Bold burgundy, pine green, pink and gold Christmas scrapbook look with photos, fairy lights and cut-out stickers.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600&family=Pinyon+Script&family=Playfair+Display:ital,wght@0,700;0,800;1,700&display=swap" rel="stylesheet">
+<style>
+:root{ /* layout: December scrapbook. Every section is its own coloured page with a big cut-out sticker climbing out of the corner. One theme by choice. */
+color-scheme:light;--paper:#fbf4ea;--card:#fffdf8;--ink:#2b1b18;--muted:#7a6a62;--line:#ead9c6;--wine:#8a1c26;--wine-deep:#5d121a;--pine:#1f4d3a;--gold:#c2913a;--cream:#fbefd9;--pink:#f8d9da;--butter:#f6e2b3;
+--good:#1f7a4a;--good-bg:#dff3e6;--bad:#b3283c;--bad-bg:#fbe3e6;
+--display:"Playfair Display",Georgia,"Times New Roman",serif;--script:"Pinyon Script","Snell Roundhand",cursive;--body:"Golos Text",system-ui,-apple-system,"Segoe UI",sans-serif}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper) radial-gradient(circle at 20px 20px,rgba(138,28,38,.09) 2px,transparent 3px) 0 0/44px 44px;color:var(--ink);font:400 17px/1.6 var(--body)}
+img{max-width:100%;height:auto;display:block}
+main{max-width:940px;margin:0 auto;padding:20px 16px 90px;display:flex;flex-direction:column;gap:84px}
+h1,h2,h3{font-family:var(--display);text-wrap:balance;margin:0;line-height:1.08}
+p{margin:0}
+button{font:inherit;color:inherit;cursor:pointer}
+button:focus-visible,a:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.page{--fg:var(--ink);--mut:var(--muted);--h:var(--wine);--acc:var(--gold);position:relative;background:var(--bgc);color:var(--fg);border-radius:34px;padding:clamp(22px,4.6vw,46px);display:flex;flex-direction:column;gap:22px;box-shadow:0 26px 40px -30px rgba(70,15,20,.55)}
+.t-pink{--bgc:var(--pink)}.t-gold{--bgc:var(--butter);--acc:var(--wine)}.t-white{--bgc:#fff;border:3px solid var(--wine)}
+.t-wine{--bgc:var(--wine);--fg:var(--cream);--mut:#f0c9bf;--h:#fff;--acc:#f3cf8e}
+.t-pine{--bgc:var(--pine);--fg:var(--cream);--mut:#cfe0d4;--h:#fff;--acc:#f3cf8e}
+.head{display:grid;grid-template-columns:1fr auto;gap:14px;align-items:end}
+.head>div{display:flex;flex-direction:column;gap:6px}
+.part{font-family:var(--script);font-size:40px;line-height:.9;color:var(--acc)}
+h2{font-size:clamp(32px,6vw,52px);font-weight:800;color:var(--h)}
+h3{font-size:25px;font-weight:700;color:var(--h)}
+.time{font-size:12px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;background:var(--fg);color:var(--bgc);border-radius:999px;padding:4px 12px;align-self:flex-start;margin-top:4px}
+.t-white .time{color:#fff}
+.sticker{width:clamp(110px,24vw,200px);margin-top:calc(-1*clamp(60px,11vw,96px));filter:drop-shadow(0 12px 12px rgba(40,10,10,.35))}
+.task{font-size:19px;font-weight:500}
+.uk{color:var(--mut)}
+ul.plain{margin:0;padding-left:20px;display:flex;flex-direction:column;gap:8px}
+ul.plain li::marker{color:var(--acc)}
+ul.plain.two{columns:2 300px;column-gap:36px;display:block}
+.two li{break-inside:avoid;margin-bottom:8px}
+.items{display:flex;flex-direction:column;gap:12px;counter-reset:i}
+.item,.note,.shop,.day{--fg:var(--ink);--mut:var(--muted);--h:var(--wine);--acc:var(--wine);color:var(--ink)}
+.item{counter-increment:i;display:grid;grid-template-columns:auto 1fr;column-gap:14px;row-gap:12px;padding:16px 18px;background:var(--card);border-radius:20px;box-shadow:0 5px 0 rgba(70,15,20,.16)}
+.item::before{content:counter(i);display:grid;place-items:center;width:38px;height:38px;border-radius:50%;background:var(--wine);color:var(--cream);font:700 19px/1 var(--display);font-variant-numeric:tabular-nums}
+.item:nth-child(even)::before{background:var(--pine)}
+.item>p{align-self:center;font-weight:500;font-size:18px}
+.opts{grid-column:2;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.opt{border:2px solid var(--line);background:#fff;border-radius:999px;padding:8px 16px;text-align:left;font-weight:500;transition:transform .12s,border-color .12s,background .12s}
+.opt:hover{border-color:var(--wine);transform:translateY(-2px)}
+.opt.ok{background:var(--good-bg);border-color:var(--good);color:var(--good);font-weight:600}
+.opt.ok::before{content:"✓ "}
+.opt.no{background:var(--bad-bg);border-color:var(--bad);color:var(--bad);text-decoration:line-through}
+.opt.pick{background:var(--wine);border-color:var(--wine);color:var(--cream)}
+.score{font:italic 700 22px/1.2 var(--display);color:var(--h);font-variant-numeric:tabular-nums;min-height:1em}
+.note{background:var(--card);border-radius:8px 22px 22px 8px;border-left:8px solid var(--gold);padding:22px 24px;display:flex;flex-direction:column;gap:10px;box-shadow:0 5px 0 rgba(70,15,20,.16)}
+@media (max-width:520px){.item{grid-template-columns:1fr}.item::before{display:none}.opts{grid-column:1}.item>p::before{content:counter(i) ". ";color:var(--wine);font-weight:600}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<main>
+
+<style>
+.cover{position:relative;background:radial-gradient(circle at 12% 18%,rgba(255,255,255,.5) 1.5px,transparent 2.5px) 0 0/90px 80px,radial-gradient(circle at 70% 60%,rgba(255,255,255,.35) 2px,transparent 3px) 30px 20px/130px 110px,radial-gradient(120% 90% at 80% 100%,#b23645 0,var(--wine) 45%,var(--wine-deep) 100%);color:var(--cream);border-radius:34px;padding:clamp(24px,5vw,50px);padding-bottom:clamp(54px,8vw,76px);display:grid;grid-template-columns:1.15fr .85fr;gap:20px;overflow:hidden;box-shadow:0 30px 44px -28px rgba(70,15,20,.7)}
+.cover-text{display:flex;flex-direction:column;gap:16px;align-self:center;position:relative;z-index:2}
+.level{font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:#f3cf8e}
+h1{font-size:clamp(42px,8vw,78px);font-weight:800;color:#fff}
+h1 em{display:block;font-family:var(--script);font-style:normal;font-weight:400;color:#f3cf8e;font-size:1.5em;line-height:.8;margin-bottom:.08em}
+.cover p{max-width:34ch;color:#f8e3d8;font-size:18px}
+.plan{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin:0;padding:0;font-size:14px}
+.plan a{display:block;background:rgba(255,255,255,.12);border:1px solid rgba(251,239,217,.5);border-radius:999px;padding:5px 13px;color:var(--cream);text-decoration:none;font-weight:500}
+.plan a:hover{background:var(--cream);color:var(--wine)}
+.collage{position:relative;min-height:360px}
+.collage img{position:absolute;filter:drop-shadow(0 14px 16px rgba(0,0,0,.42))}
+.c-tree{right:0;bottom:-12%;width:80%}
+.c-dec{left:-16%;top:2%;width:72%;transform:rotate(-8deg);z-index:2}
+.c-orn{right:-4%;top:-14%;width:38%;z-index:3}
+.c-holly{left:0;bottom:0;width:32%;transform:rotate(-14deg);z-index:3}
+.c-ginger{left:-22%;bottom:22%;width:30%;transform:rotate(12deg);z-index:1}
+.lights{position:absolute;left:0;right:0;bottom:16px;display:flex;justify-content:space-around;padding:0 18px;z-index:4}
+.lights::before{content:"";position:absolute;left:0;right:0;top:-6px;border-top:2px solid rgba(0,0,0,.45);border-radius:50%;height:14px}
+.lights i{width:13px;height:19px;border-radius:50% 50% 50% 50%/40% 40% 60% 60%;background:var(--c);box-shadow:0 0 16px 4px var(--c);animation:tw 2.4s ease-in-out infinite}
+.lights i:nth-child(4n+1){--c:#ffd36b}.lights i:nth-child(4n+2){--c:#ff7a8a;animation-delay:.6s}.lights i:nth-child(4n+3){--c:#7fe3a8;animation-delay:1.2s}.lights i:nth-child(4n){--c:#fff3d6;animation-delay:1.8s}
+@keyframes tw{50%{opacity:.35;box-shadow:0 0 4px 0 var(--c)}}
+@media (max-width:680px){.cover{grid-template-columns:1fr}.collage{min-height:300px;max-width:360px;width:100%;margin:0 auto}.c-ginger{left:-4%}.lights i:nth-child(n+11){display:none}}
+</style>
+<header class="cover">
+<div class="cover-text">
+<span class="level">A2+ / B1 · future forms · speaking</span>
+<h1><em>December</em>plans, ads &amp; perfect gifts</h1>
+<p>Last time you looked back at 2026. Today you show your vision board and talk about the future: plans, arrangements, predictions and the Christmas ads from your childhood.</p>
+<ul class="plan"><li><a href="#warmup">Warm-up</a></li><li><a href="#vision">Vision board</a></li><li><a href="#grammar">Grammar</a></li><li><a href="#ads">Ads</a></li><li><a href="#photos">Photos</a></li><li><a href="#diary">Diary</a></li><li><a href="#vocab">Gifts</a></li><li><a href="#dialogue">Dialogue</a></li><li><a href="#speaking">Speaking</a></li><li><a href="#homework">Homework</a></li></ul>
+</div>
+<div class="collage" aria-hidden="true">
+<img class="c-tree" src="img/tree.webp" alt="">
+<img class="c-orn" src="img/ornaments.webp" alt="">
+<img class="c-holly" src="img/holly.webp" alt="">
+<img class="c-ginger" src="img/gingerbread.webp" alt="">
+</div>
+<div class="lights" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+</header>
+
+<style>
+#tot{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}
+#tot .or,.pickrow .or{font:italic 700 19px/1 var(--display);color:var(--gold)}
+#tot .opts{align-self:center}
+</style>
+<section class="page t-pink" id="warmup">
+<div class="head"><div><span class="part">one</span><h2>🎄 This or that?</h2><span class="time">5 min</span></div><img class="sticker" src="img/really.webp" alt="A sparkly speech bubble that says really?" style="transform:rotate(7deg)"></div>
+<p class="task">Choose one option in each pair. Explain your choice in one or two sentences.</p>
+<div class="items" id="tot"></div>
+</section>
+
+<section class="page t-gold" id="vision">
+<div class="head"><div><span class="part">two</span><h2>🖼️ Your vision board</h2><span class="time">8 min</span></div><img class="sticker" src="img/tree-art.webp" alt="A painted Christmas tree with a red bow" style="transform:rotate(-5deg);width:clamp(96px,19vw,160px)"></div>
+<p class="task">Show your vision board. Talk about each picture for about a minute. Use these phrases.</p>
+<ul class="plain two">
+<li><b>In 2027 I'm going to…</b> <span class="uk">— У 2027 я збираюся…</span></li>
+<li><b>I'd like to…</b> <span class="uk">— Я б хотіла…</span></li>
+<li><b>I'm planning to…</b> <span class="uk">— Я планую…</span></li>
+<li><b>My main goal is to…</b> <span class="uk">— Моя головна мета —…</span></li>
+<li><b>I think I'll…</b> <span class="uk">— Думаю, що я…</span></li>
+<li><b>I might…</b> <span class="uk">— Можливо, я…</span></li>
+<li><b>This picture stands for…</b> <span class="uk">— Ця картинка означає…</span></li>
+<li><b>I chose it because…</b> <span class="uk">— Я обрала її, тому що…</span></li>
+</ul>
+<div class="note"><h3>Answer the questions</h3>
+<ul class="plain">
+<li>Which picture is the most important for you? Why?</li>
+<li>Which goal is the easiest? Which one is the hardest?</li>
+<li>What is the first small step you are going to take in January?</li>
+<li>Who will help you with your goals?</li>
+<li>What are you going to stop doing in 2027?</li>
+<li>Where are you going to keep your vision board?</li>
+<li>Which goal will change your life the most?</li>
+<li>How will you feel in December 2027 if everything comes true?</li>
+</ul></div>
+</section>
+
+<style>
+.futures{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px}
+.future{border-radius:24px;padding:22px;display:flex;flex-direction:column;gap:10px;color:#fff;background:var(--b);box-shadow:0 6px 0 rgba(0,0,0,.18)}
+.future:nth-child(odd){transform:rotate(-.6deg)}.future:nth-child(even){transform:rotate(.6deg)}
+.future h3{font-size:31px;color:#fff}
+.future .form{font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;background:rgba(255,255,255,.2);border-radius:999px;padding:3px 10px;align-self:flex-start}
+.future .ex{font:italic 700 20px/1.35 var(--display);background:rgba(255,255,255,.16);border-radius:14px;padding:10px 13px}
+.future .uk{color:inherit;opacity:.9;font-size:15px}
+.future ul{margin:0;padding-left:18px;display:flex;flex-direction:column;gap:4px}
+.exh{display:flex;flex-direction:column;gap:4px;margin-top:14px}
+.exh span{font-family:var(--script);font-size:30px;line-height:1;color:var(--gold)}
+.build{grid-column:2;display:flex;flex-direction:column;gap:10px}
+.slots{min-height:50px;border:2px dashed var(--line);border-radius:16px;padding:7px;display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.slots:empty::before{content:"Tap the words in the correct order";color:var(--muted);font-size:15px;padding:0 8px}
+.slots.ok{border:2px solid var(--good);background:var(--good-bg)}.slots.no{border:2px solid var(--bad);background:var(--bad-bg)}
+.tiles{display:flex;flex-wrap:wrap;gap:6px;min-height:8px}
+.tile{border:2px solid var(--pine);background:#fff;color:var(--pine);border-radius:12px;padding:6px 12px;font-weight:600}
+.slots .tile{background:var(--pine);color:#fff}
+.tile:hover{transform:translateY(-2px)}
+.words{align-self:center;display:flex;flex-wrap:wrap;gap:4px 2px;font-size:19px;font-weight:500}
+.word{border:0;background:none;padding:2px 6px;border-radius:8px;border-bottom:2px dotted var(--gold)}
+.word:hover{background:var(--butter)}
+.word.hit{background:var(--bad-bg);color:var(--bad);text-decoration:line-through;border-bottom-color:transparent}
+.word.miss{animation:shake .3s}
+@keyframes shake{25%{transform:translateX(-4px)}75%{transform:translateX(4px)}}
+.fix{grid-column:2;color:var(--good);font-weight:600}
+.fix:empty{display:none}
+@media (max-width:520px){.build,.fix{grid-column:1}}
+</style>
+<section class="page t-white" id="grammar">
+<div class="head"><div><span class="part">three</span><h2>🧩 Five ways to talk about the future</h2><span class="time">22 min</span></div><img class="sticker" src="img/elf.webp" alt="A toy elf in a red hat hiding a smile" style="width:clamp(84px,15vw,130px);transform:rotate(5deg)"></div>
+<p class="task">Read the five cards. Then do the four exercises.</p>
+<div class="futures">
+<div class="future" style="--b:var(--wine)"><span class="form">will + verb</span><h3>will</h3>
+<ul><li>a decision you make now</li><li>an offer or a promise</li><li>what you think will happen</li></ul>
+<p class="ex">It's cold. I'll close the window.<br>I think she'll love it.</p>
+<p class="uk">Вирішую зараз · обіцяю · думаю, що буде. Слова: I think, I'm sure, probably, I promise.</p></div>
+<div class="future" style="--b:var(--pine)"><span class="form">am / is / are going to + verb</span><h3>be going to</h3>
+<ul><li>a plan you decided before</li><li>you can see what is coming</li></ul>
+<p class="ex">I'm going to learn Italian in 2027.<br>Look at the sky! It's going to snow.</p>
+<p class="uk">Вже вирішила, є намір · бачу, що зараз станеться.</p></div>
+<div class="future" style="--b:#b07a1f"><span class="form">am / is / are + verb-ing</span><h3>present continuous</h3>
+<ul><li>a fixed arrangement with a time, a place or other people</li></ul>
+<p class="ex">I'm meeting Ira at 7 on Tuesday.<br>We're flying to Kraków on 2 January.</p>
+<p class="uk">Домовленість: є час, місце, квитки, столик, запис у календарі.</p></div>
+<div class="future" style="--b:#2d4a6b"><span class="form">verb / verb + s</span><h3>present simple</h3>
+<ul><li>timetables and programmes: trains, films, shops, lessons</li></ul>
+<p class="ex">The train leaves at 7:15.<br>The market opens at 10 tomorrow.</p>
+<p class="uk">Розклад: потяги, сеанси, магазини, уроки.</p></div>
+<div class="future" style="--b:#c2566c"><span class="form">might + verb</span><h3>might</h3>
+<ul><li>maybe: you are not sure</li></ul>
+<p class="ex">We might stay at home this year.<br>It might not snow.</p>
+<p class="uk">Можливо, десь 50 на 50. Після might — дієслово без to.</p></div>
+</div>
+<div class="exh"><span>exercise one</span><h3>Choose the correct form</h3></div>
+<div class="items" id="ex-gram"></div>
+<p class="score" id="ex-gram-score"></p>
+<div class="exh"><span>exercise two</span><h3>Why this form?</h3><p>Read the sentence and choose the reason.</p></div>
+<div class="items" id="ex-why"></div>
+<p class="score" id="ex-why-score"></p>
+<div class="exh"><span>exercise three</span><h3>Build the sentence</h3><p>Tap the words in the correct order. Tap a word in your sentence to take it back.</p></div>
+<div class="items" id="ex-build"></div>
+<p class="score" id="ex-build-score"></p>
+<div class="exh"><span>exercise four</span><h3>Find the mistake</h3><p>One word in each sentence is wrong. Tap it.</p></div>
+<div class="items" id="ex-fix"></div>
+<p class="score" id="ex-fix-score"></p>
+</section>
+
+<style>
+.wall{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:34px 24px;padding:14px 6px 6px}
+.polaroid{position:relative;background:#fff;color:var(--ink);padding:12px 12px 16px;border-radius:4px;box-shadow:0 18px 26px -10px rgba(0,0,0,.5);display:flex;flex-direction:column;gap:10px;margin:0}
+.polaroid:nth-child(odd){transform:rotate(-2deg)}.polaroid:nth-child(even){transform:rotate(2deg)}
+.polaroid::before{content:"";position:absolute;top:-12px;left:50%;width:92px;height:26px;margin-left:-46px;background:rgba(243,207,142,.85);transform:rotate(-3deg);box-shadow:0 2px 4px rgba(0,0,0,.15)}
+.polaroid .pic{aspect-ratio:4/3;background:var(--pink);display:flex;align-items:center;justify-content:center;overflow:hidden}
+.polaroid .pic img{width:100%;height:100%;object-fit:cover}
+.polaroid .pic img.cut{object-fit:contain;padding:10px}
+.polaroid .pic img.top{object-position:50% 12%}
+.polaroid figcaption{display:flex;flex-direction:column;gap:4px;font-size:16px}
+.polaroid b{font:700 23px/1.1 var(--display);color:var(--wine)}
+</style>
+<section class="page t-wine" id="ads">
+<div class="head"><div><span class="part">four</span><h2>📺 Ads from our childhood</h2><span class="time">8 min</span></div><img class="sticker" src="img/snowman.webp" alt="A fluffy toy snowman in a green hat and scarf" style="width:clamp(84px,16vw,136px);transform:rotate(-6deg)"></div>
+<p class="task">Look at the photos. Do you remember these ads and this video? Tell me about them.</p>
+<div class="wall">
+<figure class="polaroid"><div class="pic"><img src="img/truck.jpg" alt="A red Coca-Cola truck covered in lights at night"></div><figcaption><b>The red truck</b>Where did you see it? How did you feel when it came on TV?</figcaption></figure>
+<figure class="polaroid"><div class="pic"><img src="img/fireplace.jpg" alt="Two cartoon candy characters in Christmas jumpers by a fireplace and a tree"></div><figcaption><b>The candy friends</b>Who are they waiting for by the fireplace? What happens next?</figcaption></figure>
+<figure class="polaroid"><div class="pic"><img class="top" src="img/singer.jpg" alt="A singer in a red Santa suit with her arms open"></div><figcaption><b>The December song</b>When do you first hear it every year? Do you love it or hate it?</figcaption></figure>
+</div>
+<div class="exh"><span>your opinion</span><h3>Christmas ads in 2040</h3><p>Choose <b>will</b>, <b>might</b> or <b>won't</b> for each sentence. There is no wrong answer. Explain why.</p></div>
+<div class="items" id="ex-ads"></div>
+<div class="note"><h3>Your ad</h3><p>You are making a Christmas ad for 2040. Describe it in five sentences: <i>My ad is going to show…</i> · <i>People will…</i> · <i>It might…</i> · <i>It won't…</i></p></div>
+</section>
+
+<section class="page t-pine" id="photos">
+<div class="head"><div><span class="part">five</span><h2>📸 What is going to happen?</h2><span class="time">4 min</span></div><img class="sticker" src="img/holly.webp" alt="Holly leaves with red berries" style="transform:rotate(10deg);width:clamp(96px,18vw,150px)"></div>
+<p class="task">You can see what is coming. Say two sentences with <b>be going to</b> about each picture and one with <b>I think … will</b>.</p>
+<div class="wall">
+<figure class="polaroid"><div class="pic"><img class="top" src="img/party.jpg" alt="A woman in a fluffy coat wrapped in fairy lights, standing on a pile of presents"></div><figcaption><b>The party look</b>Where is she going tonight? Who are the presents for?</figcaption></figure>
+<figure class="polaroid"><div class="pic"><img class="cut" src="img/elf.webp" alt="A toy elf in a red hat covering his mouth"></div><figcaption><b>The elf</b>He has a secret. What is he going to do while the family is sleeping?</figcaption></figure>
+<figure class="polaroid"><div class="pic"><img class="cut" src="img/snowman.webp" alt="A fluffy toy snowman in a green hat and scarf"></div><figcaption><b>The snowman</b>The sun is coming out. What is going to happen to him?</figcaption></figure>
+</div>
+</section>
+
+<style>
+.diary{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px}
+.day{background:#fff;border-top:8px solid var(--wine);border-radius:14px;padding:12px 14px;display:flex;flex-direction:column;gap:2px;box-shadow:0 5px 0 rgba(70,15,20,.16)}
+.day:nth-child(even){border-top-color:var(--pine)}
+.day .d{font:700 24px/1.1 var(--display)}
+.day .t{font-size:13px;font-weight:600;letter-spacing:.06em;color:var(--muted);font-variant-numeric:tabular-nums}
+</style>
+<section class="page t-pink" id="diary">
+<div class="head"><div><span class="part">six</span><h2>🗓️ Mia's December diary</h2><span class="time">5 min</span></div><img class="sticker" src="img/december.webp" alt="A piece of torn paper with the word December" style="transform:rotate(5deg);width:clamp(130px,28vw,240px);margin-top:-40px"></div>
+<p class="task">These are Mia's arrangements. Answer the questions. Then say full sentences: <i>On Monday she's seeing the dentist. Her train leaves at 7:15.</i></p>
+<div class="diary">
+<div class="day"><span class="d">Mon 21</span><span class="t">18:30</span>dentist</div>
+<div class="day"><span class="d">Tue 22</span><span class="t">19:00</span>dinner with Ira, Georgian restaurant</div>
+<div class="day"><span class="d">Wed 23</span><span class="t">17:00</span>office party</div>
+<div class="day"><span class="d">Thu 24</span><span class="t">07:15</span>train to Lviv</div>
+<div class="day"><span class="d">Fri 25</span><span class="t">13:00</span>Christmas lunch at grandma's</div>
+<div class="day"><span class="d">Sat 26</span><span class="t">12:00</span>skating with cousins</div>
+<div class="day"><span class="d">Sun 27</span><span class="t">16:40</span>train back to Kyiv</div>
+<div class="day"><span class="d">Thu 31</span><span class="t">21:00</span>New Year party at my place, 8 guests</div>
+</div>
+<div class="items" id="ex-diary"></div>
+<p class="score" id="ex-diary-score"></p>
+<div class="note"><h3>Your diary</h3><p>Open your calendar. Tell me five real arrangements for the next two weeks. Then ask me three questions: <i>What are you doing on…?</i></p></div>
+</section>
+
+<section class="page t-gold" id="vocab">
+<div class="head"><div><span class="part">bonus</span><h2>🎁 Gift words</h2><span class="time">5 min · if you have time</span></div><img class="sticker" src="img/gingerbread.webp" alt="A soft toy gingerbread man with a velvet bow" style="transform:rotate(-8deg);width:clamp(96px,19vw,160px)"></div>
+<p class="task">Read the words. Then choose the correct word for each sentence.</p>
+<ul class="plain two">
+<li><b>a gift / a present</b> <span class="uk">— подарунок</span></li>
+<li><b>to wrap (a present)</b> <span class="uk">— загортати (подарунок)</span></li>
+<li><b>wrapping paper</b> <span class="uk">— пакувальний папір</span></li>
+<li><b>a gift card</b> <span class="uk">— подарунковий сертифікат</span></li>
+<li><b>a receipt</b> <span class="uk">— чек</span></li>
+<li><b>to exchange</b> <span class="uk">— обміняти</span></li>
+<li><b>to return</b> <span class="uk">— повернути (в магазин)</span></li>
+<li><b>thoughtful</b> <span class="uk">— уважний, продуманий</span></li>
+<li><b>handmade</b> <span class="uk">— зроблений власноруч</span></li>
+<li><b>a wish list</b> <span class="uk">— список бажань</span></li>
+<li><b>last-minute</b> <span class="uk">— в останню хвилину</span></li>
+<li><b>to afford</b> <span class="uk">— могти собі дозволити</span></li>
+<li><b>to surprise</b> <span class="uk">— здивувати</span></li>
+<li><b>a tradition</b> <span class="uk">— традиція</span></li>
+</ul>
+<div class="items" id="ex-vocab"></div>
+<p class="score" id="ex-vocab-score"></p>
+</section>
+
+<style>
+.shop{background:var(--card);border-radius:24px;padding:20px;display:flex;flex-direction:column;gap:14px;box-shadow:0 5px 0 rgba(0,0,0,.25)}
+.chat{display:flex;flex-direction:column;gap:10px}
+.bubble{max-width:85%;padding:10px 15px;border-radius:18px 18px 18px 4px;background:var(--butter)}
+.bubble.me{align-self:flex-end;background:var(--wine);color:var(--cream);border-radius:18px 18px 4px 18px}
+.who{display:block;font-size:11px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;opacity:.7}
+.choices{display:flex;flex-direction:column;gap:8px;align-items:flex-end}
+.choices .opt{border-radius:16px;max-width:85%}
+.row{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between}
+.btn{border:2px solid var(--wine);background:transparent;color:var(--wine);border-radius:999px;padding:7px 18px;font-weight:600}
+.btn:hover{background:var(--wine);color:var(--cream)}
+</style>
+<section class="page t-pine" id="dialogue">
+<div class="head"><div><span class="part">bonus</span><h2>🛍️ In a gift shop</h2><span class="time">4 min · if you have time</span></div><img class="sticker" src="img/ornaments.webp" alt="Pink, white and red Christmas baubles on gold strings" style="width:clamp(70px,13vw,112px);margin-top:-70px"></div>
+<p class="task">You are buying a present for a friend. Choose the best reply each time. Then act out the dialogue with a present for a real person.</p>
+<div class="shop">
+<div class="chat" id="chat"></div>
+<div class="choices" id="choices"></div>
+<div class="row"><span class="score" id="chat-score"></span><button class="btn" id="chat-reset" type="button">Start again</button></div>
+</div>
+</section>
+
+<style>
+.match{display:grid;grid-template-columns:minmax(0,1fr) minmax(140px,250px);gap:20px;align-items:center}
+.match img{transform:rotate(6deg);filter:drop-shadow(0 10px 12px rgba(60,20,20,.3))}
+@media (max-width:600px){.match{grid-template-columns:1fr}.match img{max-width:220px;margin:0 auto}}
+</style>
+<section class="page t-white" id="speaking">
+<div class="head"><div><span class="part">seven</span><h2>💬 Speaking</h2><span class="time">8 min</span></div><img class="sticker" src="img/tree.webp" alt="A Christmas tree with warm lights" style="width:clamp(84px,15vw,128px)"></div>
+<p class="task">Answer the questions. Use the future forms and give details.</p>
+<ul class="plain two">
+<li>What are you doing this weekend?</li>
+<li>Who are you seeing before the end of the year?</li>
+<li>How are you going to spend 31 December?</li>
+<li>What are you going to cook or order for the holidays?</li>
+<li>What gifts are you going to buy this year? Who for?</li>
+<li>Do you think it will snow on New Year's Eve?</li>
+<li>What might change in your life in 2027?</li>
+<li>What will be the best thing about 2027, in your opinion?</li>
+<li>What time does your first working day of 2027 start?</li>
+<li>Is it OK to give money or a gift card? Why?</li>
+</ul>
+<div class="note"><div class="match"><div style="display:flex;flex-direction:column;gap:10px"><h3>The perfect match</h3>
+<p>Choose a gift for each person and explain why: <i>I'm going to get her… because…</i> · <i>I think he'll love…</i> · <i>She might like…</i> · <i>I won't buy… because…</i></p></div>
+<img src="img/match.webp" alt="A silver matchbox with the words The Perfect Match"></div>
+<ul class="plain two">
+<li>Your boss — 500 UAH</li>
+<li>Your grandma — 700 UAH</li>
+<li>A colleague you don't know well — 300 UAH</li>
+<li>A five-year-old nephew — 600 UAH</li>
+<li>A friend who has everything — 1,000 UAH</li>
+<li>A friend who loves coffee — 400 UAH</li>
+<li>Your best friend in her new flat — 1,500 UAH</li>
+<li>Yourself — no limit</li>
+</ul></div>
+</section>
+
+<section class="page t-wine" id="homework">
+<div class="head"><div><span class="part">after class</span><h2>📝 Homework</h2><span class="time">Homework</span></div><img class="sticker" src="img/tree-art.webp" alt="A painted Christmas tree with a red bow" style="width:clamp(84px,15vw,128px);transform:rotate(6deg)"></div>
+<p class="task">Do both tasks in your notebook.</p>
+<div class="note"><h3>Task 1. Write</h3><p>Write 10 sentences about the last two weeks of December: three arrangements (present continuous), three plans (be going to), two predictions or promises (will) and two things you are not sure about (might).</p></div>
+<div class="note"><h3>Task 2. Put the verb in the correct future form</h3>
+<ul class="plain">
+<li>I (meet) my friends on Saturday at 6. We have a table at the restaurant.</li>
+<li>"The phone is ringing." "I (answer) it."</li>
+<li>We've decided. We (not buy) expensive presents this year.</li>
+<li>Look at the queue! We (be) late.</li>
+<li>I'm sure you (have) a wonderful holiday.</li>
+<li>My sister (fly) to Warsaw on Monday morning. She has her ticket.</li>
+<li>The film (start) at 8:30, so don't be late.</li>
+<li>"I can't open this box." "Give it to me, I (help) you."</li>
+<li>I'm not sure about the 31st. We (go) to the mountains or we (stay) at home.</li>
+<li>I promise I (not forget) your birthday next year.</li>
+</ul></div>
+</section>
+
+</main>
+<script>
+const $=id=>document.getElementById(id);
+function el(tag,cls,text){const e=document.createElement(tag);if(cls)e.className=cls;if(text!=null)e.textContent=text;return e}
+function shuffle(a){a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
+function tally(id,total){let right=0,done=0;const s=$(id+"-score");return clean=>{done++;if(clean)right++;s.textContent=`First-try answers: ${right} of ${total}`+(done===total?(right===total?" · perfect!":" · done"):"")}}
+
+// Opinion pickers: no right answer. Each row is [sentence or null, ...options].
+function pickers(id,rows){rows.forEach(([q,...opts])=>{
+  const item=el("div","item"),o=el("div","opts");
+  opts.forEach((t,i)=>{const b=el("button","opt",t);b.type="button";b.onclick=()=>{o.querySelectorAll(".opt").forEach(c=>c.classList.remove("pick"));b.classList.add("pick")};if(i&&!q)o.append(el("span","or","or"));o.append(b)});
+  if(q)item.append(el("p",null,q));item.append(o);$(id).append(item);
+})}
+pickers("tot",[[null,"Give gifts","Get gifts"],[null,"A surprise","A wish list"],[null,"Shop online","Shop in real shops"],[null,"A real tree","An artificial tree"],[null,"A big party","A quiet evening at home"],[null,"Homemade food","A restaurant"],[null,"Snowy mountains","A warm beach"],[null,"Stay up after midnight","Go to bed early"]]);
+pickers("ex-ads",[
+["The red truck ___ still drive through cities at Christmas.","will","might","won't"],
+["Christmas ads ___ be made completely by AI.","will","might","won't"],
+["People ___ still watch ads on TV.","will","might","won't"],
+["Brands ___ use the same characters as today.","will","might","won't"],
+["The famous Christmas songs from the 90s ___ still be number one in December.","will","might","won't"],
+["Ads ___ be personal, with your name and your city.","will","might","won't"],
+["Shops ___ start their Christmas ads in September.","will","might","won't"],
+["Children ___ still wait for their favourite Christmas ad.","will","might","won't"]]);
+
+// Choice exercises. Default: the first option is correct and options are shuffled.
+// With fixed: every item shows the same options in order and the item gives the index of the right one.
+function quiz(id,data,fixed){
+  const mark=tally(id,data.length);
+  data.forEach(row=>{
+    const q=row[0],answer=fixed?fixed[row[1]]:row[1],opts=fixed||shuffle(row.slice(1));
+    const item=el("div","item"),o=el("div","opts");let tried=false;
+    opts.forEach(t=>{const b=el("button","opt",t);b.type="button";b.onclick=()=>{
+      if(item.dataset.done)return;
+      if(t===answer){b.classList.add("ok");item.dataset.done=1;mark(!tried)}
+      else{b.classList.add("no");tried=true}
+    };o.append(b)});
+    item.append(el("p",null,q),o);$(id).append(item);
+  });
+}
+quiz("ex-gram",[
+["I can't come on Friday. I ___ my cousin at the station at 6.","'m meeting","'ll meet","meet"],
+["\"There's no milk.\" \"Oh! I ___ some on my way home.\"","'ll get","'m getting","'m going to get"],
+["We've decided: we ___ a real tree this year.","'re going to buy","'ll buy","buy"],
+["Look at those clouds. It ___.","'s going to snow","'ll to snow","snows"],
+["I think you ___ the new job in 2027.","'ll get","'re getting","get"],
+["Hurry up! The film ___ at 7:30.","starts","will starting","is start"],
+["\"I'm cold.\" \"Here, I ___ you my scarf.\"","'ll give","'m giving","'m going to give"],
+["Careful! You ___ that box of ornaments!","'re going to drop","'re dropping","drop"],
+["We ___ a party on the 31st. Eight friends have already said yes.","'re having","'ll have","have"],
+["I'm not sure about my holidays. I ___ to Poland, or I ___ here.","might go / might stay","'m going / 'm staying","go / stay"],
+["I promise I ___ you every week next year.","'ll call","'m calling","call"],
+["The Christmas market ___ at 10 a.m. tomorrow.","opens","is going open","will opens"]]);
+quiz("ex-why",[
+["I'm seeing the dentist at 6:30 on Monday.",1],
+["I'm going to learn to ski this winter.",0],
+["Wait, I'll open the door for you.",2],
+["I think prices will go up next year.",3],
+["My flight lands at 9:40.",4],
+["We're flying to Kraków on 2 January.",1],
+["She's going to stop drinking coffee after 4 p.m.",0],
+["He's carrying too many bags. He's going to fall!",3],
+["Don't worry, I won't tell anyone about the surprise.",2],
+["The concert starts at 8.",4]],
+["A plan","A fixed arrangement","A decision now, an offer or a promise","A prediction","A timetable"]);
+
+// Sentence builder: tap tiles into order, tap a placed tile to take it back
+(function(id,list){
+  const mark=tally(id,list.length);
+  list.forEach(sentence=>{
+    const words=sentence.split(" ");let order=shuffle(words);if(order.join(" ")===sentence)order.reverse();
+    const item=el("div","item"),box=el("div","build"),slots=el("div","slots"),tiles=el("div","tiles");let tried=false;
+    order.forEach(w=>{const b=el("button","tile",w);b.type="button";b.onclick=()=>{
+      if(item.dataset.done)return;
+      (b.parentNode===tiles?slots:tiles).append(b);slots.className="slots";
+      if(!tiles.children.length){
+        if([...slots.children].map(x=>x.textContent).join(" ")===sentence){slots.classList.add("ok");item.dataset.done=1;mark(!tried)}
+        else{slots.classList.add("no");tried=true}
+      }
+    };tiles.append(b)});
+    box.append(slots,tiles);item.append(box);$(id).append(item);
+  });
+})("ex-build",[
+"I'm going to wrap the presents tonight.",
+"We're having dinner with my parents on Friday.",
+"I think it will snow next week.",
+"Are you going to buy a real tree?",
+"What are you doing on New Year's Eve?",
+"She won't forget your birthday this time.",
+"The shop closes at nine tomorrow.",
+"We might stay at home this year."]);
+
+// Find the mistake: tap the wrong word to see the correct sentence
+(function(id,list){
+  const mark=tally(id,list.length);
+  list.forEach(([sentence,wrong,fixed])=>{
+    const item=el("div","item"),line=el("div","words"),fix=el("p","fix");let tried=false;
+    sentence.split(" ").forEach((w,i)=>{const b=el("button","word",w);b.type="button";b.onclick=()=>{
+      if(item.dataset.done)return;
+      if(i===wrong){b.classList.add("hit");fix.textContent="✓ "+fixed;item.dataset.done=1;mark(!tried)}
+      else{tried=true;b.classList.remove("miss");void b.offsetWidth;b.classList.add("miss")}
+    };line.append(b)});
+    item.append(line,fix);$(id).append(item);
+  });
+})("ex-fix",[
+["I will to call you tomorrow.",2,"I will call you tomorrow."],
+["She going to visit her grandma on Sunday.",0,"She's going to visit her grandma on Sunday."],
+["We're meet Ira at 7 on Tuesday.",1,"We're meeting Ira at 7 on Tuesday."],
+["I think it is snow tomorrow.",3,"I think it will snow tomorrow."],
+["Are you will come to the party?",0,"Will you come to the party?"],
+["They doesn't going to travel this year.",1,"They aren't going to travel this year."],
+["The shop close at nine tonight.",2,"The shop closes at nine tonight."],
+["It might to snow tonight.",2,"It might snow tonight."]]);
+
+quiz("ex-diary",[
+["What is Mia doing on Monday evening?","She's seeing the dentist.","She's meeting Ira.","She's going skating."],
+["Who is she having dinner with on Tuesday?","With Ira.","With her grandma.","With her cousins."],
+["When is the office party?","On Wednesday at 5.","On Thursday at 7:15.","On the 31st."],
+["What time does her train to Lviv leave?","At 7:15.","At 16:40.","At 13:00."],
+["Where is she having Christmas lunch?","At her grandma's.","At a Georgian restaurant.","At the office."],
+["What is she doing on Saturday at noon?","She's going skating with her cousins.","She's travelling back to Kyiv.","She's having lunch at her grandma's."],
+["When is she coming back to Kyiv?","On Sunday afternoon.","On Saturday morning.","On Thursday evening."],
+["How many people are coming to her New Year party?","Eight.","Six.","Twelve."]]);
+quiz("ex-vocab",[
+["I always keep the ___ in case the jumper doesn't fit.","receipt","recipe","ticket"],
+["She doesn't buy gifts. She gives ___ scarves that she knits herself.","handmade","last-minute","expensive"],
+["It's 24 December and he's still in the shopping centre. He's a ___ shopper.","last-minute","thoughtful","handmade"],
+["The shoes were too small, so I ___ them for a bigger size.","exchanged","wrapped","afforded"],
+["I don't know what she likes, so I'm going to give her a ___ for a bookshop.","gift card","receipt","wish list"],
+["Can you help me ___ this present? I'm terrible with paper and tape.","wrap","return","surprise"],
+["That watch is beautiful, but I can't ___ it this month.","afford","exchange","wrap"],
+["He remembered my favourite tea. What a ___ gift!","thoughtful","last-minute","handmade"]]);
+
+// Dialogue builder
+const steps=[
+["Hi! Can I help you?","Yes, please. I'm looking for a gift for my friend.","Yes, I look a gift to my friend.","Give me a gift."],
+["Lovely. What does she like?","She's into candles and cosy things.","She is like candles.","She likes me."],
+["What's your budget?","I'd like to spend about 800 hryvnias.","I have budget is 800.","Money is no."],
+["How about this candle set? It's handmade.","It looks nice. How much is it?","It looks nicely. How much it costs?","How many is it?"],
+["It's 750 hryvnias.","Great, I'll take it.","Great, I take.","Great, I'm taking it on Friday."],
+["Would you like me to wrap it?","Yes, please. I'm seeing her tonight.","Yes, wrap. I see her tonight.","Yes, I like. I will to see her tonight."],
+["Here's your receipt.","Thanks. Can she exchange it if she doesn't like it?","Thanks. She can exchange?","Thanks. Can she exchange it if she won't like it?"],
+["Of course, within 14 days. Anything else?","No, that's all, thank you. Have a nice day!","No, it's all. Bye.","Nothing more, give me bag."]];
+let at=0,first=0,missed=false;
+function say(text,me){const b=el("div","bubble"+(me?" me":""));b.append(el("span","who",me?"You":"Shop assistant"),document.createTextNode(text));$("chat").append(b)}
+function step(){
+  const c=$("choices");c.textContent="";
+  if(at>=steps.length){$("chat-score").textContent=`First-try answers: ${first} of ${steps.length}`;return}
+  $("chat-score").textContent=`Line ${at+1} of ${steps.length}`;
+  const [line,...opts]=steps[at];say(line,false);missed=false;
+  shuffle(opts).forEach(t=>{const b=el("button","opt",t);b.type="button";b.onclick=()=>{
+    if(t===opts[0]){if(!missed)first++;say(t,true);at++;step()}else{b.classList.add("no");missed=true}
+  };c.append(b)});
+}
+$("chat-reset").onclick=()=>{at=0;first=0;$("chat").textContent="";step()};
+step();
+</script>
+</body>
+</html>
